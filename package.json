@@ -11,5 +11,9 @@
   },
   "dependencies": {
     "concurrently": "^8.2.2"
+  },
+  "devDependencies": {
+    "@railway/cli": "^4.31.0",
+    "vercel": "^50.32.5"
   }
 }
